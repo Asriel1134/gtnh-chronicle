@@ -1,0 +1,2 @@
+package gregtech.api.recipe.check;
+public class SimpleCheckRecipeResult implements CheckRecipeResult{final String key;public SimpleCheckRecipeResult(String k){key=k;}public String getID(){return "simple_result";}public boolean wasSuccessful(){return false;}public boolean persistsOnShutdown(){return false;}public String getTranslationKey(){return "GT5U.gui.text.recipe_result."+key;}public String getDisplayString(){throw new AssertionError("don't read arbitrary display string");}}

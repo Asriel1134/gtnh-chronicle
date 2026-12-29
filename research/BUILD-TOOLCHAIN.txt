@@ -1,0 +1,22 @@
+GTNH Chronicle 2.2.0 official toolchain verification, 2026-12-28 (UTC)
+Settings plugin: com.gtnewhorizons.gtnhsettingsconvention 2.0.34
+Actual GTNHGradle 2.0.34 SHA-256 6f6552ceadbdd7d37c13a9d6006e4a61f2c1ea5da992a32777c116c3333b6d94
+Actual RetroFuturaGradle 2.0.6 SHA-256 71cf9b9648ab33617f40c9d96659f0de7e9fbc32d21b032bfba9826ad27ab33d
+Both pinned plugin JAR hashes match the prior 1.0.1/2.0.0/2.1.0 verified official framework.
+Gradle 9.7.1 pinned distribution SHA-256 acd53f1edaf02f1a8ff99879f8a34b302661a057d9b063ae9e35b552f804d20a
+Gradle Wrapper JAR (from exact previous 2.1.0 source) SHA-256 7a9ce74cff467ca1bf60a4fcd9f05185acceda4d0f382434d393e17864262c5d
+Prior official wrapper audit (--version, distribution digest freshly reverified): Gradle 9.7.1, revision 92f0512e7f06d84621afba191f75e265363890cf; Java 25.0.5.1.
+Temurin Linux x64 toolchains downloaded from official GitHub releases again into a cold scratch workspace and SHA-256 compared to the exact earlier vendor checksum sidecars (all matched):
+- https://github.com/adoptium/temurin8-binaries/releases/tag/jdk8u514-b01
+  OpenJDK8U-jdk_x64_linux_hotspot_8u514b01.tar.gz 27eda854481d20806d918b30cdd417c6bed4fd15882e24f3595dc8ae7fb5d095 (actual official Java 8 compiler)
+- https://github.com/adoptium/temurin17-binaries/releases/tag/jdk-17.0.21.1%2B2
+  OpenJDK17U-jdk_x64_linux_hotspot_17.0.21.1_2.tar.gz 0b0ac5eab6db6abaec68c9913bcddb31321e5da411c45073d520d9c125e6f7b4 (actual RFG Fernflower process)
+- https://github.com/adoptium/temurin25-binaries/releases/tag/jdk-25.0.5.1%2B2
+  OpenJDK25U-jdk_x64_linux_hotspot_25.0.5.1_2.tar.gz 760f91b22c3efc9bd1b64ff950598231be82928cc807e30691a0e7a2995a62c0 (actual Gradle runtime)
+- Java 21.0.13.1 (system OpenJDK) used for isolated source/test checks.
+
+Optional formatting configuration: original GTNH ExampleMod 0.2.2 raw GitHub endpoint returned repeated HTTP 503; official Blowdryer LOCAL mode with exact repository blob files is used. No formatter replacement or compiler fallback. Git blob tree 71cdb85b643fcd56f344852b0cf236baa5f77748:
+- gtnhShared/spotless.gradle git ed56cb789d27b9d18f63600bcc66feb599101ec3 SHA-256 c73509111f17f83d22077c6bb19277d11d1c213a67b76b339ff9ad10f6e1950c
+- gtnhShared/spotless.eclipseformat.xml git 183ef10bdb7998732b308594f5f23248ae855922 SHA-256 3e1707ec5733ca05ef3c19ba55287bc24ce284bc6886ad2a450fb4429f30257d
+- gtnhShared/spotless.importorder git ce4fe2747d41373585a70f04a605d0659c904870 SHA-256 2822f4cfa32ae41f19dcacce67f7539261b76a8acf0b6453d6fa573f2621d194
+Fetched via GitHub public API and verified their actual Git object hashes (blob header+bytes). License notice licenses/ExampleMod-MIT.txt.

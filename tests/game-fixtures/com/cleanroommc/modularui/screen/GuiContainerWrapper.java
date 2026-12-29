@@ -1,0 +1,2 @@
+package com.cleanroommc.modularui.screen;
+public class GuiContainerWrapper {public final Object field_147002_h;public final Screen testScreen=new Screen();public Screen getScreen(){return testScreen;}public static class Screen {public Panel mainPanel=new Panel();public Panel getMainPanel(){return mainPanel;}}public static class Panel {public java.util.List<Object> children=new java.util.ArrayList<>();public java.util.List<Object> getChildren(){return children;}}public GuiContainerWrapper(Object c){field_147002_h=c;}}

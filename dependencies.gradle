@@ -1,0 +1,3 @@
+// Optional mods resolved reflectively; no required compile-time dependency.
+dependencies {
+}

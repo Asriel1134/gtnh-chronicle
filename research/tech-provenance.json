@@ -1,0 +1,636 @@
+{
+  "pack": "2.9.3",
+  "commit": "3d40134d616edcde87d4d42d434e2b7d0617fdeb",
+  "rules": [
+    {
+      "id": "quest:ae2",
+      "quest_uuid": "04a27f21-d9c7-47a8-9d78-b0ba367cb23e",
+      "tier": "AE2",
+      "source_path": "AppliedEnergisti-AAAAAAAAAAAAAAAAAAAAIw==/StartingYourAE2J-BKJ_IdnHR6ideLC6NnyyPg==.json",
+      "git_blob": "e16725f91e506757a765ef7ea791406937827105"
+    },
+    {
+      "id": "quest:stargate_base",
+      "quest_uuid": "00000000-0000-0000-0000-000000000a0e",
+      "tier": "Endgame",
+      "source_path": "EndgameGoals-AAAAAAAAAAAAAAAAAAAAHQ==/StargateBase-AAAAAAAAAAAAAAAAAAAKDg==.json",
+      "git_blob": "d03c82c0069631bb704f06fcf1ae34d8733e0f4d"
+    },
+    {
+      "id": "item:stargate_base",
+      "item": "SGCraft:stargateBase",
+      "meta": 0,
+      "tier": "Endgame",
+      "source_path": "EndgameGoals-AAAAAAAAAAAAAAAAAAAAHQ==/StargateBase-AAAAAAAAAAAAAAAAAAAKDg==.json",
+      "git_blob": "d03c82c0069631bb704f06fcf1ae34d8733e0f4d"
+    },
+    {
+      "id": "quest:stargate_control",
+      "quest_uuid": "00000000-0000-0000-0000-000000000a25",
+      "tier": "Endgame",
+      "source_path": "EndgameGoals-AAAAAAAAAAAAAAAAAAAAHQ==/StargateCommand-AAAAAAAAAAAAAAAAAAAKJQ==.json",
+      "git_blob": "d9cbed3ce55f701fd5dda06151e6e94abb6f9de5"
+    },
+    {
+      "id": "quest:tier_uxv",
+      "quest_uuid": "ef023b56-e2ca-45ee-a5a8-0269b9828a26",
+      "tier": "UXV",
+      "source_path": "EndgameGoals-AAAAAAAAAAAAAAAAAAAAHQ==/Tier13UXV-7wI7VuLKRe6lqAJpuYKKJg==.json",
+      "git_blob": "ab889274c166dc4cdeeba0423de0059a82760b68"
+    },
+    {
+      "id": "item:tier_uxv",
+      "item": "gregtech:gt.blockmachines",
+      "meta": 11233,
+      "tier": "UXV",
+      "source_path": "EndgameGoals-AAAAAAAAAAAAAAAAAAAAHQ==/Tier13UXV-7wI7VuLKRe6lqAJpuYKKJg==.json",
+      "git_blob": "ab889274c166dc4cdeeba0423de0059a82760b68"
+    },
+    {
+      "id": "quest:assembly_line",
+      "quest_uuid": "00000000-0000-0000-0000-000000000584",
+      "tier": "IV",
+      "source_path": "MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/AssemblyLine-AAAAAAAAAAAAAAAAAAAFhA==.json",
+      "git_blob": "483ef7d5b44071875868cf03c8c363cf1339af95"
+    },
+    {
+      "id": "item:assembly_line",
+      "item": "gregtech:gt.blockmachines",
+      "meta": 1170,
+      "tier": "IV",
+      "source_path": "MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/AssemblyLine-AAAAAAAAAAAAAAAAAAAFhA==.json",
+      "git_blob": "483ef7d5b44071875868cf03c8c363cf1339af95"
+    },
+    {
+      "id": "quest:railcraft_steam",
+      "quest_uuid": "00000000-0000-0000-0000-000000000230",
+      "tier": "Steam",
+      "source_path": "MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/RailcraftSteamPo-AAAAAAAAAAAAAAAAAAACMA==.json",
+      "git_blob": "c50c3f899abc1f0b2747ec40588fa93b873d47ad"
+    },
+    {
+      "id": "quest:coke_array",
+      "quest_uuid": "00000000-0000-0000-0000-0000000002bb",
+      "tier": "Steam",
+      "source_path": "MultiblockGoals-AAAAAAAAAAAAAAAAAAAADA==/WhyOneCokeOvenWh-AAAAAAAAAAAAAAAAAAACuw==.json",
+      "git_blob": "83f07d961d3075e12a6fe30b06bb627346bef867"
+    },
+    {
+      "id": "quest:moon_arrival",
+      "quest_uuid": "00000000-0000-0000-0000-000000000430",
+      "tier": "Space",
+      "source_path": "SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/MoonArrival-AAAAAAAAAAAAAAAAAAAEMA==.json",
+      "git_blob": "c9719520feaed73a4a14f8e83ba9d978e85367c8"
+    },
+    {
+      "id": "quest:rocket_1",
+      "quest_uuid": "00000000-0000-0000-0000-00000000032a",
+      "tier": "Space",
+      "source_path": "SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/RocketTier1-AAAAAAAAAAAAAAAAAAADKg==.json",
+      "git_blob": "8602d614b6410d23898b5b8497ab47be27f1c82c"
+    },
+    {
+      "id": "item:rocket_1",
+      "item": "GalacticraftCore:item.spaceship",
+      "meta": 0,
+      "tier": "Space",
+      "source_path": "SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/RocketTier1-AAAAAAAAAAAAAAAAAAADKg==.json",
+      "git_blob": "8602d614b6410d23898b5b8497ab47be27f1c82c"
+    },
+    {
+      "id": "quest:rocket_2",
+      "quest_uuid": "00000000-0000-0000-0000-000000000595",
+      "tier": "Space",
+      "source_path": "SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/RocketTier2-AAAAAAAAAAAAAAAAAAAFlQ==.json",
+      "git_blob": "188a2d8820ceadb698f3adf4de1debf71b226873"
+    },
+    {
+      "id": "item:rocket_2",
+      "item": "GalacticraftMars:item.spaceshipTier2",
+      "meta": 0,
+      "tier": "Space",
+      "source_path": "SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/RocketTier2-AAAAAAAAAAAAAAAAAAAFlQ==.json",
+      "git_blob": "188a2d8820ceadb698f3adf4de1debf71b226873"
+    },
+    {
+      "id": "quest:rocket_3",
+      "quest_uuid": "00000000-0000-0000-0000-0000000005ae",
+      "tier": "Space",
+      "source_path": "SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/RocketTier3-AAAAAAAAAAAAAAAAAAAFrg==.json",
+      "git_blob": "4be807ef6b011a5599eeb76cc507b9ec528be1d8"
+    },
+    {
+      "id": "item:rocket_3",
+      "item": "GalacticraftMars:item.itemTier3Rocket",
+      "meta": 0,
+      "tier": "Space",
+      "source_path": "SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/RocketTier3-AAAAAAAAAAAAAAAAAAAFrg==.json",
+      "git_blob": "4be807ef6b011a5599eeb76cc507b9ec528be1d8"
+    },
+    {
+      "id": "quest:rocket_4",
+      "quest_uuid": "00000000-0000-0000-0000-0000000005ff",
+      "tier": "Space",
+      "source_path": "SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/RocketTier4-AAAAAAAAAAAAAAAAAAAF_w==.json",
+      "git_blob": "d14883a3fbe34a6b0b082cdcdbae70618ce78c20"
+    },
+    {
+      "id": "item:rocket_4",
+      "item": "GalaxySpace:item.Tier4Rocket",
+      "meta": 0,
+      "tier": "Space",
+      "source_path": "SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/RocketTier4-AAAAAAAAAAAAAAAAAAAF_w==.json",
+      "git_blob": "d14883a3fbe34a6b0b082cdcdbae70618ce78c20"
+    },
+    {
+      "id": "quest:rocket_5",
+      "quest_uuid": "00000000-0000-0000-0000-0000000006be",
+      "tier": "Space",
+      "source_path": "SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/RocketTier5-AAAAAAAAAAAAAAAAAAAGvg==.json",
+      "git_blob": "39e30e3eff76fb3dcd08f15fae798ee90b78cba6"
+    },
+    {
+      "id": "item:rocket_5",
+      "item": "GalaxySpace:item.Tier5Rocket",
+      "meta": 0,
+      "tier": "Space",
+      "source_path": "SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/RocketTier5-AAAAAAAAAAAAAAAAAAAGvg==.json",
+      "git_blob": "39e30e3eff76fb3dcd08f15fae798ee90b78cba6"
+    },
+    {
+      "id": "quest:rocket_6",
+      "quest_uuid": "00000000-0000-0000-0000-000000000a50",
+      "tier": "Space",
+      "source_path": "SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/RocketTier6-AAAAAAAAAAAAAAAAAAAKUA==.json",
+      "git_blob": "efdfea1f43bc097eed4143e6eed1a7a00b929d6f"
+    },
+    {
+      "id": "item:rocket_6",
+      "item": "GalaxySpace:item.Tier6Rocket",
+      "meta": 0,
+      "tier": "Space",
+      "source_path": "SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/RocketTier6-AAAAAAAAAAAAAAAAAAAKUA==.json",
+      "git_blob": "efdfea1f43bc097eed4143e6eed1a7a00b929d6f"
+    },
+    {
+      "id": "quest:rocket_7",
+      "quest_uuid": "00000000-0000-0000-0000-000000000a52",
+      "tier": "Space",
+      "source_path": "SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/RocketTier7-AAAAAAAAAAAAAAAAAAAKUg==.json",
+      "git_blob": "d125f2dca8a0503b85234a6fb1c7aefe99d7f374"
+    },
+    {
+      "id": "item:rocket_7",
+      "item": "GalaxySpace:item.Tier7Rocket",
+      "meta": 0,
+      "tier": "Space",
+      "source_path": "SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/RocketTier7-AAAAAAAAAAAAAAAAAAAKUg==.json",
+      "git_blob": "d125f2dca8a0503b85234a6fb1c7aefe99d7f374"
+    },
+    {
+      "id": "quest:rocket_8",
+      "quest_uuid": "00000000-0000-0000-0000-000000000a54",
+      "tier": "Space",
+      "source_path": "SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/RocketTier8-AAAAAAAAAAAAAAAAAAAKVA==.json",
+      "git_blob": "e6330666a47bdfb1ffc4b30a5a0741780f830226"
+    },
+    {
+      "id": "item:rocket_8",
+      "item": "GalaxySpace:item.Tier8Rocket",
+      "meta": 0,
+      "tier": "Space",
+      "source_path": "SpaceRace-AAAAAAAAAAAAAAAAAAAAIg==/RocketTier8-AAAAAAAAAAAAAAAAAAAKVA==.json",
+      "git_blob": "e6330666a47bdfb1ffc4b30a5a0741780f830226"
+    },
+    {
+      "id": "quest:steel",
+      "quest_uuid": "00000000-0000-0000-0000-000000000041",
+      "tier": "Steam",
+      "source_path": "Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/Blastoff-AAAAAAAAAAAAAAAAAAAAQQ==.json",
+      "git_blob": "d55295c32517d26fb4924b3384576b0254cbcf24"
+    },
+    {
+      "id": "item:steel",
+      "item": "gregtech:gt.metaitem.01",
+      "meta": 11305,
+      "tier": "Steam",
+      "source_path": "Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/Blastoff-AAAAAAAAAAAAAAAAAAAAQQ==.json",
+      "git_blob": "d55295c32517d26fb4924b3384576b0254cbcf24"
+    },
+    {
+      "id": "quest:steam_macerator",
+      "quest_uuid": "00000000-0000-0000-0000-000000000032",
+      "tier": "Steam",
+      "source_path": "Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/Maceratorv10-AAAAAAAAAAAAAAAAAAAAMg==.json",
+      "git_blob": "d8d4a7218cc43c0c9a7554f175e5a8b6f579f9cb"
+    },
+    {
+      "id": "item:steam_macerator",
+      "item": "gregtech:gt.blockmachines",
+      "meta": 106,
+      "tier": "Steam",
+      "source_path": "Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/Maceratorv10-AAAAAAAAAAAAAAAAAAAAMg==.json",
+      "git_blob": "d8d4a7218cc43c0c9a7554f175e5a8b6f579f9cb"
+    },
+    {
+      "id": "quest:steam_furnace",
+      "quest_uuid": "00000000-0000-0000-0000-00000000003f",
+      "tier": "Steam",
+      "source_path": "Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/UsingSteamtoCook-AAAAAAAAAAAAAAAAAAAAPw==.json",
+      "git_blob": "9e7911f4bd35ee4fb491ab4b81d6205add0a5401"
+    },
+    {
+      "id": "item:steam_furnace",
+      "item": "gregtech:gt.blockmachines",
+      "meta": 103,
+      "tier": "Steam",
+      "source_path": "Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/UsingSteamtoCook-AAAAAAAAAAAAAAAAAAAAPw==.json",
+      "git_blob": "9e7911f4bd35ee4fb491ab4b81d6205add0a5401"
+    },
+    {
+      "id": "quest:steam",
+      "quest_uuid": "00000000-0000-0000-0000-00000000002c",
+      "tier": "Steam",
+      "source_path": "Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/WelcometoTier05S-AAAAAAAAAAAAAAAAAAAALA==.json",
+      "git_blob": "1fcc3b4f5e8f0ae037e127e5496f8f3a790cb169"
+    },
+    {
+      "id": "item:steam",
+      "item": "gregtech:gt.blockmachines",
+      "meta": 100,
+      "tier": "Steam",
+      "source_path": "Tier05Steam-AAAAAAAAAAAAAAAAAAAAAg==/WelcometoTier05S-AAAAAAAAAAAAAAAAAAAALA==.json",
+      "git_blob": "1fcc3b4f5e8f0ae037e127e5496f8f3a790cb169"
+    },
+    {
+      "id": "quest:coke_automation",
+      "quest_uuid": "5c004ad6-5942-4e86-ba28-a705e59ebd18",
+      "tier": "Stone",
+      "source_path": "Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/AutomatedCokeOve-XABK1llCToa6KKcF5Z69GA==.json",
+      "git_blob": "a23e6ccac924e3f64053f39bb11174842a1b9f3c"
+    },
+    {
+      "id": "item:coke_automation",
+      "item": "gregtech:gt.blockmachines",
+      "meta": 237,
+      "tier": "Stone",
+      "source_path": "Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/AutomatedCokeOve-XABK1llCToa6KKcF5Z69GA==.json",
+      "git_blob": "a23e6ccac924e3f64053f39bb11174842a1b9f3c"
+    },
+    {
+      "id": "quest:charcoal",
+      "quest_uuid": "00000000-0000-0000-0000-00000000001b",
+      "tier": "Stone",
+      "source_path": "Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/FinallySomePower-AAAAAAAAAAAAAAAAAAAAGw==.json",
+      "git_blob": "d3a7683643903d6478e038662562106c379dfac1"
+    },
+    {
+      "id": "quest:bronze",
+      "quest_uuid": "00000000-0000-0000-0000-000000000023",
+      "tier": "Stone",
+      "source_path": "Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/MakingBronze-AAAAAAAAAAAAAAAAAAAAIw==.json",
+      "git_blob": "8eaf16698589a005c1ed4d31125ec61f8535d7f2"
+    },
+    {
+      "id": "item:bronze",
+      "item": "gregtech:gt.metaitem.01",
+      "meta": 11300,
+      "tier": "Stone",
+      "source_path": "Tier0StoneAge-AAAAAAAAAAAAAAAAAAAAAQ==/MakingBronze-AAAAAAAAAAAAAAAAAAAAIw==.json",
+      "git_blob": "8eaf16698589a005c1ed4d31125ec61f8535d7f2"
+    },
+    {
+      "id": "quest:tier_uev",
+      "quest_uuid": "93d3c0dd-bba1-4ef2-b510-9a4f7c0f1902",
+      "tier": "UEV",
+      "source_path": "Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/Tier10UEV-k9PA3buhTvK1EJpPfA8ZAg==.json",
+      "git_blob": "67ec1ab3cd39c72260319d7c91011fb1d40b0f54"
+    },
+    {
+      "id": "item:tier_uev",
+      "item": "gregtech:gt.blockmachines",
+      "meta": 11230,
+      "tier": "UEV",
+      "source_path": "Tier10UEV-D_aFb1hFQH2PDkN0_KvAEQ==/Tier10UEV-k9PA3buhTvK1EJpPfA8ZAg==.json",
+      "git_blob": "67ec1ab3cd39c72260319d7c91011fb1d40b0f54"
+    },
+    {
+      "id": "quest:tier_uiv",
+      "quest_uuid": "bbed58f9-e43e-4cbc-b0f9-61a2e4412754",
+      "tier": "UIV",
+      "source_path": "Tier11UIV-ytf2QCzUSk6ihcYeRbwblw==/Tier11UIV-u-1Y-eQ-TLyw-WGi5EEnVA==.json",
+      "git_blob": "bce5c92068b8b013abaca385dea07ea5f4e56f68"
+    },
+    {
+      "id": "item:tier_uiv",
+      "item": "gregtech:gt.blockmachines",
+      "meta": 11231,
+      "tier": "UIV",
+      "source_path": "Tier11UIV-ytf2QCzUSk6ihcYeRbwblw==/Tier11UIV-u-1Y-eQ-TLyw-WGi5EEnVA==.json",
+      "git_blob": "bce5c92068b8b013abaca385dea07ea5f4e56f68"
+    },
+    {
+      "id": "quest:tier_umv",
+      "quest_uuid": "8e55efaa-a808-43f0-ab85-adad5b480442",
+      "tier": "UMV",
+      "source_path": "Tier12UMV-l37V2WvbSHGZQ5oMgAfBuw==/Tier12UMV-jlXvqqgIQ_Crha2tW0gEQg==.json",
+      "git_blob": "7869fc9b8970dacd11527e6ff0e7015c9c3e2de1"
+    },
+    {
+      "id": "item:tier_umv",
+      "item": "gregtech:gt.blockmachines",
+      "meta": 11232,
+      "tier": "UMV",
+      "source_path": "Tier12UMV-l37V2WvbSHGZQ5oMgAfBuw==/Tier12UMV-jlXvqqgIQ_Crha2tW0gEQg==.json",
+      "git_blob": "7869fc9b8970dacd11527e6ff0e7015c9c3e2de1"
+    },
+    {
+      "id": "quest:circuit_assembler",
+      "quest_uuid": "00000000-0000-0000-0000-00000000031b",
+      "tier": "LV",
+      "source_path": "Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/BasicCircuitAsse-AAAAAAAAAAAAAAAAAAADGw==.json",
+      "git_blob": "0c5b386edc26e8af23be794c035650a9d599040d"
+    },
+    {
+      "id": "item:circuit_assembler",
+      "item": "gregtech:gt.blockmachines",
+      "meta": 1180,
+      "tier": "LV",
+      "source_path": "Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/BasicCircuitAsse-AAAAAAAAAAAAAAAAAAADGw==.json",
+      "git_blob": "0c5b386edc26e8af23be794c035650a9d599040d"
+    },
+    {
+      "id": "quest:electric_macerator",
+      "quest_uuid": "00000000-0000-0000-0000-00000000005e",
+      "tier": "LV",
+      "source_path": "Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/ElectricMacerato-AAAAAAAAAAAAAAAAAAAAXg==.json",
+      "git_blob": "7392d85b275bfd4180e402366e3269a6bfdb2a4a"
+    },
+    {
+      "id": "quest:electric_steel",
+      "quest_uuid": "00000000-0000-0000-0000-000000000297",
+      "tier": "LV",
+      "source_path": "Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/FasterSteelProdu-AAAAAAAAAAAAAAAAAAAClw==.json",
+      "git_blob": "2cc7004e28bb7f104052764a85133fc2fb366a09"
+    },
+    {
+      "id": "quest:lv",
+      "quest_uuid": "00000000-0000-0000-0000-000000000058",
+      "tier": "LV",
+      "source_path": "Tier1LV-AAAAAAAAAAAAAAAAAAAAAw==/WelcometoTier1LV-AAAAAAAAAAAAAAAAAAAAWA==.json",
+      "git_blob": "498bbd72fdea1a3bbf86f77ae7ab872002e6ca5b"
+    },
+    {
+      "id": "quest:diesel",
+      "quest_uuid": "00000000-0000-0000-0000-000000000229",
+      "tier": "MV",
+      "source_path": "Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/DieselFuel-AAAAAAAAAAAAAAAAAAACKQ==.json",
+      "git_blob": "f64f02d6b5f8ba960b50d5c0b6cc10ab9ffd1982"
+    },
+    {
+      "id": "item:diesel",
+      "item": "gregtech:gt.metaitem.01",
+      "meta": 30708,
+      "tier": "MV",
+      "source_path": "Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/DieselFuel-AAAAAAAAAAAAAAAAAAACKQ==.json",
+      "git_blob": "f64f02d6b5f8ba960b50d5c0b6cc10ab9ffd1982"
+    },
+    {
+      "id": "quest:polyethylene",
+      "quest_uuid": "00000000-0000-0000-0000-0000000002f7",
+      "tier": "MV",
+      "source_path": "Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/MoltenPolyethyle-AAAAAAAAAAAAAAAAAAAC9w==.json",
+      "git_blob": "28391ea2e6d03104c91112653498bc0713725e0c"
+    },
+    {
+      "id": "item:polyethylene",
+      "item": "gregtech:gt.metaitem.99",
+      "meta": 874,
+      "tier": "MV",
+      "source_path": "Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/MoltenPolyethyle-AAAAAAAAAAAAAAAAAAAC9w==.json",
+      "git_blob": "28391ea2e6d03104c91112653498bc0713725e0c"
+    },
+    {
+      "id": "quest:stainless",
+      "quest_uuid": "00000000-0000-0000-0000-0000000002f1",
+      "tier": "MV",
+      "source_path": "Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/StainlessSteelEB-AAAAAAAAAAAAAAAAAAAC8Q==.json",
+      "git_blob": "a5ed95a29418ccf8add21647975a8b474b1fa9d6"
+    },
+    {
+      "id": "item:stainless",
+      "item": "gregtech:gt.metaitem.01",
+      "meta": 11306,
+      "tier": "MV",
+      "source_path": "Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/StainlessSteelEB-AAAAAAAAAAAAAAAAAAAC8Q==.json",
+      "git_blob": "a5ed95a29418ccf8add21647975a8b474b1fa9d6"
+    },
+    {
+      "id": "quest:ebf_upgrade",
+      "quest_uuid": "00000000-0000-0000-0000-0000000005d6",
+      "tier": "MV",
+      "source_path": "Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/StainlessTakingT-AAAAAAAAAAAAAAAAAAAF1g==.json",
+      "git_blob": "838939765d35934de18760a8ca4b21a4a9f8b71a"
+    },
+    {
+      "id": "quest:tier_mv",
+      "quest_uuid": "00000000-0000-0000-0000-00000000047c",
+      "tier": "MV",
+      "source_path": "Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/Tier2MV-AAAAAAAAAAAAAAAAAAAEfA==.json",
+      "git_blob": "6b372ad13dd93d076f1bafdaf761ccbc1c1fdbf2"
+    },
+    {
+      "id": "item:tier_mv",
+      "item": "gregtech:gt.blockmachines",
+      "meta": 12,
+      "tier": "MV",
+      "source_path": "Tier2MV-AAAAAAAAAAAAAAAAAAAABA==/Tier2MV-AAAAAAAAAAAAAAAAAAAEfA==.json",
+      "git_blob": "6b372ad13dd93d076f1bafdaf761ccbc1c1fdbf2"
+    },
+    {
+      "id": "quest:tier_hv",
+      "quest_uuid": "00000000-0000-0000-0000-0000000000a0",
+      "tier": "HV",
+      "source_path": "Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/Tier3HV-AAAAAAAAAAAAAAAAAAAAoA==.json",
+      "git_blob": "2239e9b0e481021471e5ac4945e56051d9fc7331"
+    },
+    {
+      "id": "item:tier_hv",
+      "item": "gregtech:gt.blockmachines",
+      "meta": 13,
+      "tier": "HV",
+      "source_path": "Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/Tier3HV-AAAAAAAAAAAAAAAAAAAAoA==.json",
+      "git_blob": "2239e9b0e481021471e5ac4945e56051d9fc7331"
+    },
+    {
+      "id": "quest:titanium",
+      "quest_uuid": "00000000-0000-0000-0000-00000000035c",
+      "tier": "HV",
+      "source_path": "Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/TitaniumFinally-AAAAAAAAAAAAAAAAAAADXA==.json",
+      "git_blob": "61a31fec14593e9902edcd10cbd32f515023af7e"
+    },
+    {
+      "id": "item:titanium",
+      "item": "gregtech:gt.metaitem.01",
+      "meta": 11028,
+      "tier": "HV",
+      "source_path": "Tier3HV-AAAAAAAAAAAAAAAAAAAABQ==/TitaniumFinally-AAAAAAAAAAAAAAAAAAADXA==.json",
+      "git_blob": "61a31fec14593e9902edcd10cbd32f515023af7e"
+    },
+    {
+      "id": "quest:tier_ev",
+      "quest_uuid": "00000000-0000-0000-0000-0000000000b0",
+      "tier": "EV",
+      "source_path": "Tier4EV-AAAAAAAAAAAAAAAAAAAABg==/Tier4EV-AAAAAAAAAAAAAAAAAAAAsA==.json",
+      "git_blob": "796abb979c6c5da290bc9937548d1c10c3a10cde"
+    },
+    {
+      "id": "item:tier_ev",
+      "item": "gregtech:gt.blockmachines",
+      "meta": 14,
+      "tier": "EV",
+      "source_path": "Tier4EV-AAAAAAAAAAAAAAAAAAAABg==/Tier4EV-AAAAAAAAAAAAAAAAAAAAsA==.json",
+      "git_blob": "796abb979c6c5da290bc9937548d1c10c3a10cde"
+    },
+    {
+      "id": "quest:tungstensteel",
+      "quest_uuid": "00000000-0000-0000-0000-00000000035d",
+      "tier": "EV",
+      "source_path": "Tier4EV-AAAAAAAAAAAAAAAAAAAABg==/Tungstensteel-AAAAAAAAAAAAAAAAAAADXQ==.json",
+      "git_blob": "f3ff5ce7bcc18baaa796f965b5691699a9b30687"
+    },
+    {
+      "id": "item:tungstensteel",
+      "item": "gregtech:gt.metaitem.01",
+      "meta": 11316,
+      "tier": "EV",
+      "source_path": "Tier4EV-AAAAAAAAAAAAAAAAAAAABg==/Tungstensteel-AAAAAAAAAAAAAAAAAAADXQ==.json",
+      "git_blob": "f3ff5ce7bcc18baaa796f965b5691699a9b30687"
+    },
+    {
+      "id": "quest:tier_iv",
+      "quest_uuid": "00000000-0000-0000-0000-0000000000d5",
+      "tier": "IV",
+      "source_path": "Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/Tier5IV-AAAAAAAAAAAAAAAAAAAA1Q==.json",
+      "git_blob": "4df33b7fb78bc88ca7cb542d4e28eb1fd2628d85"
+    },
+    {
+      "id": "item:tier_iv",
+      "item": "gregtech:gt.blockmachines",
+      "meta": 15,
+      "tier": "IV",
+      "source_path": "Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/Tier5IV-AAAAAAAAAAAAAAAAAAAA1Q==.json",
+      "git_blob": "4df33b7fb78bc88ca7cb542d4e28eb1fd2628d85"
+    },
+    {
+      "id": "quest:naquadah",
+      "quest_uuid": "00000000-0000-0000-0000-000000000683",
+      "tier": "IV",
+      "source_path": "Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/YourFirstNaquada-AAAAAAAAAAAAAAAAAAAGgw==.json",
+      "git_blob": "e3f3844dc8a713e00791656b6e85c5e9b27f1449"
+    },
+    {
+      "id": "item:naquadah",
+      "item": "gregtech:gt.metaitem.01",
+      "meta": 11324,
+      "tier": "IV",
+      "source_path": "Tier5IV-AAAAAAAAAAAAAAAAAAAABw==/YourFirstNaquada-AAAAAAAAAAAAAAAAAAAGgw==.json",
+      "git_blob": "e3f3844dc8a713e00791656b6e85c5e9b27f1449"
+    },
+    {
+      "id": "quest:fusion_start",
+      "quest_uuid": "00000000-0000-0000-0000-0000000004bc",
+      "tier": "LuV",
+      "source_path": "Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/StartingFusion-AAAAAAAAAAAAAAAAAAAEvA==.json",
+      "git_blob": "19cb02b3590c0f641be0de16e53febb1f4042d5c"
+    },
+    {
+      "id": "quest:tier_luv",
+      "quest_uuid": "00000000-0000-0000-0000-0000000005d5",
+      "tier": "LuV",
+      "source_path": "Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/Tier6LuV-AAAAAAAAAAAAAAAAAAAF1Q==.json",
+      "git_blob": "9ea99761b6a4d5199ff5a914f49abaef19da8d1a"
+    },
+    {
+      "id": "item:tier_luv",
+      "item": "gregtech:gt.blockmachines",
+      "meta": 16,
+      "tier": "LuV",
+      "source_path": "Tier6LuV-AAAAAAAAAAAAAAAAAAAACA==/Tier6LuV-AAAAAAAAAAAAAAAAAAAF1Q==.json",
+      "git_blob": "9ea99761b6a4d5199ff5a914f49abaef19da8d1a"
+    },
+    {
+      "id": "quest:fusion_mk2",
+      "quest_uuid": "00000000-0000-0000-0000-0000000004ad",
+      "tier": "ZPM",
+      "source_path": "Tier7ZPM-AAAAAAAAAAAAAAAAAAAAHg==/FusionReactorMKI-AAAAAAAAAAAAAAAAAAAErQ==.json",
+      "git_blob": "310f642df07752dececd65e001e65d2a7b704f10"
+    },
+    {
+      "id": "quest:tier_zpm",
+      "quest_uuid": "00000000-0000-0000-0000-000000000a32",
+      "tier": "ZPM",
+      "source_path": "Tier7ZPM-AAAAAAAAAAAAAAAAAAAAHg==/Tier7ZPM-AAAAAAAAAAAAAAAAAAAKMg==.json",
+      "git_blob": "ee692d5120f36556b4f26a8947310625e0cf7d20"
+    },
+    {
+      "id": "item:tier_zpm",
+      "item": "gregtech:gt.blockmachines",
+      "meta": 17,
+      "tier": "ZPM",
+      "source_path": "Tier7ZPM-AAAAAAAAAAAAAAAAAAAAHg==/Tier7ZPM-AAAAAAAAAAAAAAAAAAAKMg==.json",
+      "git_blob": "ee692d5120f36556b4f26a8947310625e0cf7d20"
+    },
+    {
+      "id": "quest:fusion_advanced",
+      "quest_uuid": "00000000-0000-0000-0000-0000000004b2",
+      "tier": "UV",
+      "source_path": "Tier8UV-AAAAAAAAAAAAAAAAAAAALQ==/IPutFusioninYour-AAAAAAAAAAAAAAAAAAAEsg==.json",
+      "git_blob": "7c851ed0eeea14c73362400608f5d40a408d21fe"
+    },
+    {
+      "id": "quest:tier_uv",
+      "quest_uuid": "00000000-0000-0000-0000-000000000a35",
+      "tier": "UV",
+      "source_path": "Tier8UV-AAAAAAAAAAAAAAAAAAAALQ==/Tier8UV-AAAAAAAAAAAAAAAAAAAKNQ==.json",
+      "git_blob": "a6dc220cf4b7e62a0b934dce8605d941a9d2c337"
+    },
+    {
+      "id": "item:tier_uv",
+      "item": "gregtech:gt.blockmachines",
+      "meta": 18,
+      "tier": "UV",
+      "source_path": "Tier8UV-AAAAAAAAAAAAAAAAAAAALQ==/Tier8UV-AAAAAAAAAAAAAAAAAAAKNQ==.json",
+      "git_blob": "a6dc220cf4b7e62a0b934dce8605d941a9d2c337"
+    },
+    {
+      "id": "quest:tier_uhv",
+      "quest_uuid": "00000000-0000-0000-0000-000000000a38",
+      "tier": "UHV",
+      "source_path": "Tier9UHV-AAAAAAAAAAAAAAAAAAAALg==/Tier9UHV-AAAAAAAAAAAAAAAAAAAKOA==.json",
+      "git_blob": "5ffea8b373acea7511c2ee1feecb6f4a8a0e9edb"
+    },
+    {
+      "id": "item:tier_uhv",
+      "item": "gregtech:gt.blockmachines",
+      "meta": 19,
+      "tier": "UHV",
+      "source_path": "Tier9UHV-AAAAAAAAAAAAAAAAAAAALg==/Tier9UHV-AAAAAAAAAAAAAAAAAAAKOA==.json",
+      "git_blob": "5ffea8b373acea7511c2ee1feecb6f4a8a0e9edb"
+    },
+    {
+      "id": "quest:distillation",
+      "quest_uuid": "00000000-0000-0000-0000-000000000bac",
+      "tier": "Oil",
+      "source_path": "WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/DistillationTowe-AAAAAAAAAAAAAAAAAAALrA==.json",
+      "git_blob": "b0766b34fa8f7f78c7413c67cbd65a07bf53dac7"
+    },
+    {
+      "id": "quest:oil_drill",
+      "quest_uuid": "00000000-0000-0000-0000-000000000bab",
+      "tier": "Oil",
+      "source_path": "WorkingwithOil-AAAAAAAAAAAAAAAAAAAADw==/OilDrillingRig-AAAAAAAAAAAAAAAAAAALqw==.json",
+      "git_blob": "c7f76b1b4d2e9dd1fd7cc527ae07d380312559b3"
+    }
+  ]
+}

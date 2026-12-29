@@ -1,0 +1,2 @@
+package gregtech.api.util.shutdown;
+public class ReasonOutOfItem implements ShutDownReason{private final Object requiredItem;public ReasonOutOfItem(Object item){requiredItem=item;}public String getID(){return "out_of_item";}public String getKey(){return getID();}public boolean wasCritical(){return true;}public String getDisplayString(){throw new AssertionError("custom item display name would leak");}}

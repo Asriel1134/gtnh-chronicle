@@ -1,0 +1,182 @@
+GTNH Chronicle 2.2.0 — ACTUAL official GTNHGradle 2.0.34 / RetroFuturaGradle 2.0.6 / Gradle Wrapper 9.7.1
+COLD BUILD: official compilePatchedMcJava in newly restored 2.1.0 source and SHA-pinned official toolchain:
+
+> Task :compileInjectedInterfacesJava NO-SOURCE
+> Task :extractDependencyATs SKIPPED
+> Task :generateForgeSrgMappings
+> Task :processInjectedInterfacesResources NO-SOURCE
+> Task :injectedInterfacesClasses UP-TO-DATE
+> Task :downloadVanillaJars
+> Task :downloadFernflower
+> Task :mergeVanillaSidedJars
+> Task :deobfuscateMergedJarToSrg
+> Task :decompileSrgJar
+  Decompiling took 37058 ms
+> Task :cleanupDecompSrgJar
+> Task :patchDecompiledJar
+Applied 311 patches
+> Task :applyJST
+> Task :remapDecompiledJar
+Applied 589 missing generics
+> Task :decompressDecompiledSources
+> Task :compilePatchedMcJava
+Compiling with toolchain '<source-root>-build-cache/jdk8'.
+> Task :compilePatchedMcJava
+BUILD SUCCESSFUL in 5m 12s
+12 actionable tasks: 12 executed
+
+All 12 official cold-build tasks executed. Dependency warmup reached official compileJava during in-progress source updates.
+
+FROZEN BACKEND COMPILE PREFLIGHT:
+> Task :compileInjectedInterfacesJava NO-SOURCE
+> Task :extractDependencyATs SKIPPED
+> Task :generateForgeSrgMappings SKIPPED
+> Task :downloadVanillaJars SKIPPED
+> Task :mergeVanillaSidedJars SKIPPED
+> Task :deobfuscateMergedJarToSrg SKIPPED
+> Task :downloadFernflower SKIPPED
+> Task :decompileSrgJar SKIPPED
+> Task :cleanupDecompSrgJar SKIPPED
+> Task :patchDecompiledJar SKIPPED
+> Task :applyJST SKIPPED
+> Task :remapDecompiledJar SKIPPED
+> Task :decompressDecompiledSources UP-TO-DATE
+> Task :processInjectedInterfacesResources NO-SOURCE
+> Task :injectedInterfacesClasses UP-TO-DATE
+> Task :compilePatchedMcJava UP-TO-DATE
+> Task :processPatchedMcResources UP-TO-DATE
+> Task :patchedMcClasses UP-TO-DATE
+> Task :compileApiJava NO-SOURCE
+> Task :processApiResources NO-SOURCE
+> Task :apiClasses UP-TO-DATE
+> Task :injectTags UP-TO-DATE
+> Task :compileInjectedTagsJava NO-SOURCE
+> Task :extractNatives2 UP-TO-DATE
+> Task :createMcLauncherFiles UP-TO-DATE
+> Task :compileMcLauncherJava UP-TO-DATE
+> Task :processInjectedTagsResources NO-SOURCE
+> Task :injectedTagsClasses UP-TO-DATE
+> Task :processMcLauncherResources NO-SOURCE
+> Task :mcLauncherClasses UP-TO-DATE
+> Task :compileJava UP-TO-DATE
+BUILD SUCCESSFUL in 12s
+8 actionable tasks: 8 up-to-date
+
+FINAL BUILD: canonical python build.py --offline -> pinned Gradle wrapper native reobfJar:
+> Task :generateForgeSrgMappings SKIPPED
+> Task :compileInjectedInterfacesJava NO-SOURCE
+> Task :extractDependencyATs SKIPPED
+> Task :downloadVanillaJars SKIPPED
+> Task :mergeVanillaSidedJars SKIPPED
+> Task :deobfuscateMergedJarToSrg SKIPPED
+> Task :downloadFernflower SKIPPED
+> Task :decompileSrgJar SKIPPED
+> Task :cleanupDecompSrgJar SKIPPED
+> Task :patchDecompiledJar SKIPPED
+> Task :applyJST SKIPPED
+> Task :remapDecompiledJar SKIPPED
+> Task :decompressDecompiledSources UP-TO-DATE
+> Task :processInjectedInterfacesResources NO-SOURCE
+> Task :injectedInterfacesClasses UP-TO-DATE
+> Task :compilePatchedMcJava UP-TO-DATE
+> Task :processPatchedMcResources UP-TO-DATE
+> Task :patchedMcClasses UP-TO-DATE
+> Task :compileApiJava NO-SOURCE
+> Task :processApiResources NO-SOURCE
+> Task :apiClasses UP-TO-DATE
+> Task :injectTags UP-TO-DATE
+> Task :compileInjectedTagsJava NO-SOURCE
+> Task :extractNatives2 UP-TO-DATE
+> Task :createMcLauncherFiles UP-TO-DATE
+> Task :compileMcLauncherJava UP-TO-DATE
+> Task :processInjectedTagsResources NO-SOURCE
+> Task :injectedTagsClasses UP-TO-DATE
+> Task :processMcLauncherResources NO-SOURCE
+> Task :mcLauncherClasses UP-TO-DATE
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :jar
+> Task :packageMcLauncher UP-TO-DATE
+> Task :packagePatchedMc UP-TO-DATE
+> Task :reobfJar
+BUILD SUCCESSFUL in 24s
+13 actionable tasks: 4 executed, 9 up-to-date
+Validated embedded schema-v2 / release 2.2.0 offline viewer: 806159 bytes
+Verified jar: 66 Java 8 classfiles, CRC OK, FML metadata parse OK; no dependency classes.
+Bytes: 490588 SHA256: 23e7ff93535a1fc41da486a9c1bd0e55817bb6ce35a8f47cd5781d34e6198135
+Official reobfJar output: <source-root>/dist/GTNH-Chronicle-2.2.0.jar
+
+INDEPENDENT DETERMINISM REBUILD: disposable build/libs dev/release outputs moved aside; preserved dist artifact untouched. Native ./gradlew --offline --no-daemon --no-configuration-cache --console plain reobfJar:
+> Task :generateForgeSrgMappings SKIPPED
+> Task :compileInjectedInterfacesJava NO-SOURCE
+> Task :extractDependencyATs SKIPPED
+> Task :downloadVanillaJars SKIPPED
+> Task :mergeVanillaSidedJars SKIPPED
+> Task :deobfuscateMergedJarToSrg SKIPPED
+> Task :downloadFernflower SKIPPED
+> Task :decompileSrgJar SKIPPED
+> Task :cleanupDecompSrgJar SKIPPED
+> Task :patchDecompiledJar SKIPPED
+> Task :applyJST SKIPPED
+> Task :remapDecompiledJar SKIPPED
+> Task :decompressDecompiledSources UP-TO-DATE
+> Task :processInjectedInterfacesResources NO-SOURCE
+> Task :injectedInterfacesClasses UP-TO-DATE
+> Task :compilePatchedMcJava UP-TO-DATE
+> Task :processPatchedMcResources UP-TO-DATE
+> Task :patchedMcClasses UP-TO-DATE
+> Task :compileApiJava NO-SOURCE
+> Task :processApiResources NO-SOURCE
+> Task :apiClasses UP-TO-DATE
+> Task :injectTags UP-TO-DATE
+> Task :compileInjectedTagsJava NO-SOURCE
+> Task :extractNatives2 UP-TO-DATE
+> Task :createMcLauncherFiles UP-TO-DATE
+> Task :compileMcLauncherJava UP-TO-DATE
+> Task :processInjectedTagsResources NO-SOURCE
+> Task :injectedTagsClasses UP-TO-DATE
+> Task :processMcLauncherResources NO-SOURCE
+> Task :mcLauncherClasses UP-TO-DATE
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :jar
+> Task :packageMcLauncher UP-TO-DATE
+> Task :packagePatchedMc UP-TO-DATE
+> Task :reobfJar
+BUILD SUCCESSFUL in 23s
+13 actionable tasks: 2 executed, 11 up-to-date
+Byte comparison cmp(build/libs/GTNH-Chronicle-2.2.0.jar,dist/GTNH-Chronicle-2.2.0.jar) PASS. Both SHA256 23e7ff93535a1fc41da486a9c1bd0e55817bb6ce35a8f47cd5781d34e6198135 (490588 bytes). Embedded resource SHA256 e3773d4d3da2665f5c0965c84047a5b2f58dfd74f1a873793c73718a3f978f5c (806159 bytes), exact canonical viewer.
+
+FINAL PACKAGED REGRESSION RESULTS (actual exact released JAR, isolated synthetic fixtures):
+ACTUAL_FML_ASM_DISCOVERY_PASS classes=66
+ACTUAL_FORGE_TICK_FIXTURE_PASS events=12
+JSONL validated with Python: sequence, session identity, monotonic time, counts, no drops, stable viewer exact bytes and old schema-v2 files unchanged.
+Storage + carried inventory checks: PASS
+Crafting cumulative-count + bounded AOE checks: PASS
+Game adapter checks: PASS (3 events)
+Production cache regression checks passed: 29
+Travel biome checks passed: 21
+Multiblock diagnostic checks passed: 24
+Exploration/workspace checks passed: 26
+Tech tests passed: 503 checks
+PASS journal pressure accounting, CSV formula neutralization, Unicode JSON roundtrip, read-only failure handling & viewer extraction.
+Ran 7 tests in 0.002s
+OK
+Quest detail checks passed: 37
+Reward claim checks passed: 25
+Travel biome checks passed: 21
+Production cache regression checks passed: 29
+Multiblock diagnostic checks passed: 24
+TOOL_CAPTURE_CHECK_PASS
+Ran 6 tests in 0.005s
+OK
+Optional adapters: 29 checks passed.
+Absent adapters: 4 checks passed.
+PASS oversized 122880-char event -> labelled, exact type & key fields, valid JSON, manifest, no omitted event
+PASS stable viewer first install, managed digest update, same bytes, user edit conflict, alternate existing, unrelated receipt, symlink preservation.
+PASS streaming sampled slot vs personal net, meaningful highlights, unverified storage binding and separate queue-memory drop accounting.
+PASS packaged-Java writer -> local JSONL -> Studio parser -> traceable scene & exact replay times -> summary/HTML equality
+
+Actual Forge ASM discovery and real ClientTickEvent dispatch in a fixture JVM; actual optional mod and RFB checks documented separately under tests/runtime-v2/. No full Minecraft GTNH client/server session claimed. Warnings in isolated ECJ fixtures concern private fields intentionally accessed reflectively, not release compile errors. Journal intentional read-only failure exercise is expected.

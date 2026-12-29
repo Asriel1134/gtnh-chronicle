@@ -1,0 +1,11 @@
+// Use only the official GTNH conventions; reject stale embedded viewer builds.
+tasks.named('processResources').configure {
+    doFirst {
+        File viewer = file('src/main/resources/review.html')
+        String html = viewer.isFile() ? viewer.getText('UTF-8') : ''
+        if (!(html =~ /<meta\s+name=["']chronicle-schema["']\s+content=["']2["']\s*\/?>/) ||
+            !(html =~ /<meta\s+name=["']chronicle-version["']\s+content=["']2\.2\.0["']\s*\/?>/)) {
+            throw new GradleException('Schema-v2/current 2.2.0 Chronicle Studio standalone HTML missing. Use python build.py --rebuild-viewer.')
+        }
+    }
+}
